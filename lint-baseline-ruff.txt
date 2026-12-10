@@ -1,0 +1,56 @@
+megakernel/bench/bench.py:33:31: E741 Ambiguous variable name: `l`
+megakernel/bench/code_bench.py:109:30: E741 Ambiguous variable name: `l`
+megakernel/bench/think_bench.py:123:5: E731 Do not assign a `lambda` expression, use a `def`
+megakernel/server/mk_server.py:211:56: E713 [*] Test for membership should be `not in`
+src/app.py:53:20: F401 [*] `.agent.ActionKind` imported but unused
+src/app.py:104:5: F401 [*] `.hardware.effective_hardware_info` imported but unused
+src/app.py:141:26: F401 [*] `.self_update.RepoUpdateInfo` imported but unused
+src/app.py:142:50: F401 [*] `.setup.discover_model_files` imported but unused
+src/app.py:2133:9: F841 Local variable `first_idx` is assigned to but never used
+src/app.py:3153:9: F841 Local variable `thinking_token` is assigned to but never used
+src/app.py:4173:1: E402 Module level import not at top of file
+src/app.py:4173:18: F401 [*] `.cli._format_cli_status` imported but unused
+src/app.py:4173:38: F401 [*] `.cli._format_model_profiles_summary` imported but unused
+src/app.py:4173:70: F401 [*] `.cli._format_slash_commands_summary` imported but unused
+src/app_rendering.py:15:1: E402 Module level import not at top of file
+src/app_rendering.py:16:1: E402 Module level import not at top of file
+src/app_rendering.py:18:1: E402 Module level import not at top of file
+src/app_rendering.py:19:1: E402 Module level import not at top of file
+src/app_rendering.py:20:1: E402 Module level import not at top of file
+src/commands.py:941:9: F841 Local variable `profiles` is assigned to but never used
+src/harness.py:17:47: F401 [*] `.skills_registry.sync_skills_manifest` imported but unused
+src/mcp_support/config.py:7:20: F401 [*] `typing.Any` imported but unused
+src/mcp_support/results.py:4:20: F401 [*] `typing.Any` imported but unused
+src/observation/processors.py:215:9: F841 Local variable `bytes_per_window` is assigned to but never used
+src/sdk/__init__.py:1:33: F401 `..persistent_memory.build_system_prompt` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+src/sdk/__init__.py:2:32: F401 `..runtime_registry.create_runtime_client` imported but unused; consider removing, adding to `__all__`, or using a redundant alias
+src/sdk/fix.py:17:5: F401 [*] `.tok_s.TokenGenerationEstimate` imported but unused
+src/sdk/fix.py:18:5: F401 [*] `.tok_s.estimate_token_generation_speed` imported but unused
+src/sdk/fix.py:948:5: F841 Local variable `rows` is assigned to but never used
+src/service_controller.py:5:8: F401 [*] `asyncio` imported but unused
+src/session_logging.py:12:8: F401 [*] `sys` imported but unused
+src/swap_llama.py:16:8: F401 [*] `httpx` imported but unused
+tests/test_app.py:37:32: F401 [*] `src.device_sources.DeviceSource` imported but unused
+tests/test_app.py:38:29: F401 [*] `src.peripherals.Observation` imported but unused
+tests/test_app.py:38:42: F401 [*] `src.peripherals.ObservationModality` imported but unused
+tests/test_app.py:38:63: F401 [*] `src.peripherals.PeripheralDevice` imported but unused
+tests/test_app.py:38:81: F401 [*] `src.peripherals.PeripheralKind` imported but unused
+tests/test_app.py:38:97: F401 [*] `src.peripherals.PeripheralTransport` imported but unused
+tests/test_app.py:1209:13: F841 Local variable `payload` is assigned to but never used
+tests/test_context_harness.py:13:5: F401 [*] `src.harness.active_step` imported but unused
+tests/test_context_harness.py:14:5: F401 [*] `src.harness.allowed_tools_for_state` imported but unused
+tests/test_context_harness.py:18:5: F401 [*] `src.harness.infer_stage` imported but unused
+tests/test_context_memory.py:3:8: F401 [*] `asyncio` imported but unused
+tests/test_context_memory.py:9:23: F401 [*] `src.agent.ActionKind` imported but unused
+tests/test_device_tags.py:3:8: F401 [*] `asyncio` imported but unused
+tests/test_device_tags.py:13:29: F401 [*] `src.peripherals.Observation` imported but unused
+tests/test_harness.py:21:5: F401 [*] `src.harness.TodoItem` imported but unused
+tests/test_harness.py:34:5: F401 [*] `src.harness.set_preferred_skills` imported but unused
+tests/test_litellm_runtime.py:3:8: F401 [*] `asyncio` imported but unused
+tests/test_skill_command_flow.py:116:1: E402 Module level import not at top of file
+tests/test_skill_command_flow.py:117:1: E402 Module level import not at top of file
+tests/test_startup_update_flow.py:116:1: E402 Module level import not at top of file
+tests/test_startup_update_flow.py:117:1: E402 Module level import not at top of file
+tests/test_startup_update_flow.py:118:1: E402 Module level import not at top of file
+tests/test_tui_protocol.py:3:8: F401 [*] `asyncio` imported but unused
+tests/test_workflow_runner.py:140:18: F841 Local variable `create_session` is assigned to but never used
